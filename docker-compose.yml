@@ -1,0 +1,11 @@
+services:
+  webapi:
+    image: ${DOCKER_REGISTRY-}webapi
+    build:
+      context: .
+      dockerfile: backend/webapi/Dockerfile
+  nginx:
+    image: ${DOCKER_REGISTRY-}nginx
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile

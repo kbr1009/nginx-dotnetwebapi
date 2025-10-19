@@ -1,0 +1,14 @@
+services:
+  webapi:
+    expose:
+    - "8080"
+    networks:
+    - nginx-backend
+  nginx:
+    ports:
+    - 80:80 
+    networks:
+    - nginx-backend
+networks:
+  nginx-backend:
+    driver: bridge
